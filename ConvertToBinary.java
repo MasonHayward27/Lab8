@@ -10,10 +10,15 @@ public class ConvertToBinary
     public static void main(String[] args) {
         Scanner scnr = new Scanner(System.in);
         Stack<Integer> stack = new Stack<>();
-        boolean whileStatus = true;
+        String ending = "";
         
-        while (whileStatus) {
-            System.out.print("Enter an integer in [0, 2147483647] or done to end: ");
+        while (!ending.equals("done")) {
+            System.out.print("Enter an integer in [0, " + Integer.MAX_VALUE + "] or done to end: ");
+            ending = scnr.nextLine();
+            
+            if (!ending.equals("done")) {
+                int num = Integer.parseInt(ending);
+            }
         }
     }
 }
