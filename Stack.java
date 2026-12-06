@@ -31,8 +31,11 @@ public class Stack<E> implements StackInterface<E>
     }
     
     public E pop() {
-        E temp = head.value;
-        head = head.next;
+        E temp = null;
+        if (head != null) {
+            temp = head.value;
+            head = head.next;
+        }
         return temp;
     }
     
