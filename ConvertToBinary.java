@@ -32,7 +32,9 @@ public class ConvertToBinary
                 while (!stack.isEmpty()) {
                     System.out.print(stack.pop());
                 }
-                System.out.println();
+                System.out.println("\nPress Enter to continue");
+                scnr.nextLine();
+                System.out.print("\f");
             }
         }
     }
