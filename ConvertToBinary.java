@@ -18,6 +18,21 @@ public class ConvertToBinary
             
             if (!ending.equals("done")) {
                 int num = Integer.parseInt(ending);
+                
+                if (num == 0) {
+                    stack.push(0);
+                }
+                else {
+                    while (num > 0) {
+                        stack.push(num % 2);
+                        num = num / 2;
+                    }
+                }
+                System.out.print("The equivalent binary number is: ");
+                while (!stack.isEmpty()) {
+                    System.out.print(stack.pop());
+                }
+                System.out.println();
             }
         }
     }
