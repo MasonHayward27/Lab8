@@ -1,6 +1,6 @@
 import java.util.Scanner;
 /**
- * Write a description of class PostFixCalculator here.
+ * Contains a main method to convert a postfix expression to a number.
  *
  * @author Mason Hayward
  * @version 12/6/2026
