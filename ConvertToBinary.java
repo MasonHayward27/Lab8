@@ -1,6 +1,6 @@
 import java.util.Scanner;
 /**
- * update this and don't forget this time
+ * Contains a main method to convert integer numbers to binary.
  *
  * @author Mason Hayward
  * @version 12/6/2026
