@@ -16,7 +16,7 @@ public class ConvertToBinary
             System.out.print("Enter an integer in [0, " + Integer.MAX_VALUE + "] or done to end: ");
             ending = scnr.nextLine();
             
-            if (!ending.equals("done")) {
+            if (!ending.equalsIgnoreCase("done")) {
                 int num = Integer.parseInt(ending);
                 
                 if (num == 0) {
